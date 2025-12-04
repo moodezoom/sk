@@ -1,0 +1,5 @@
+{
+  "name": "متابعة الطلاب الذكية (Smart Student Tracker)",
+  "description": "A comprehensive gradebook and behavior tracking application for teachers, featuring Arabic RTL support, automatic calculations, and Gemini AI-powered performance reports.",
+  "requestFramePermissions": []
+}
